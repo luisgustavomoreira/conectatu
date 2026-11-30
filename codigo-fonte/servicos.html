@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Profissionais - conecta, tu</title>
+  <link href="css/global.css" rel="stylesheet"/>
+  <link href="css/servicos.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="top">
+   <a class="logo" href="index.html"><img src="img/logo.png" alt="conecta, tu"/></a>
+   <nav aria-label="Navegação principal" class="topnav">
+    <a href="servicos.html">Encontre serviços</a>
+    <a href="como-funciona.html">Como funciona</a>
+    <a href="login.html">Entrar</a>
+    <a class="out" href="cadastro.html">Criar conta</a>
+   </nav>
+  </header>
+  <main class="section">
+   <div class="head">
+    <div>
+     <h1>Todos os profissionais</h1>
+     <p class="muted">Explore exemplos de serviços e profissionais.</p>
+    </div>
+    <a class="btn" href="cadastro.html">quero oferecer meu serviço</a>
+   </div>
+   <section class="panel" style="margin-bottom: 2rem;">
+    <form action="servicos.html" class="grid3" method="get">
+     <div class="field">
+      <label>Serviço ou profissional</label>
+      <input name="q" placeholder="Ex.: eletricista"/>
+     </div>
+     <div class="field">
+      <label>Categoria</label>
+      <select name="categoria">
+       <option>Todas</option>
+       <option>Design</option>
+       <option>Tecnologia</option>
+       <option>Marketing</option>
+       <option>Educação</option>
+       <option>Saúde</option>
+       <option>Jurídico</option>
+       <option>Finanças</option>
+       <option>Diversos</option>
+      </select>
+     </div>
+     <div class="field">
+      <label>Ordenar por</label>
+      <select name="ordem">
+       <option>Relevância</option>
+       <option>Melhor avaliação</option>
+       <option>Menor preço</option>
+      </select>
+     </div>
+     <button class="btn" type="submit">Buscar</button>
+    </form>
+   </section>
+   <div class="profs">
+    <article class="prof" data-category="Design" data-price="250" data-rating="4.9">
+     <img class="big" src="img/mariana.jpg" alt="Mariana Costa"/>
+     <h3>Mariana Costa</h3>
+     <p>Designer gráfica</p>
+     <p class="stars">★ 4,9 &middot; 28 avaliações</p>
+     <p>Criação de identidade visual, materiais digitais e peças para redes sociais.</p>
+     <a class="btn" href="perfil.html?p=mariana" style="margin-top: 10px;">Ver perfil</a>
+    </article>
+    <article class="prof" data-category="Tecnologia" data-price="120" data-rating="4.8">
+     <img class="big" src="img/rafael.jpg" alt="Rafael Alves"/>
+     <h3>Rafael Alves</h3>
+     <p>Suporte de tecnologia</p>
+     <p class="stars">★ 4,8 &middot; 21 avaliações</p>
+     <p>Instalação, configuração e suporte para computadores e redes.</p>
+     <a class="btn" href="perfil.html?p=rafael" style="margin-top: 10px;">Ver perfil</a>
+    </article>
+    <article class="prof" data-category="Educação" data-price="90" data-rating="5.0">
+     <img class="big" src="img/juliana.jpg" alt="Juliana Santos"/>
+     <h3>Juliana Santos</h3>
+     <p>Professora particular</p>
+     <p class="stars">★ 5,0 &middot; 16 avaliações</p>
+     <p>Aulas de reforço e acompanhamento escolar personalizado.</p>
+     <a class="btn" href="perfil.html?p=juliana" style="margin-top: 10px;">Ver perfil</a>
+    </article>
+    <article class="prof" data-category="Marketing" data-price="180" data-rating="4.7">
+     <img class="big" src="img/camila.jpg" alt="Camila Rocha"/>
+     <h3>Camila Rocha</h3>
+     <p>Social media</p>
+     <p class="stars">★ 4,7 &middot; 19 avaliações</p>
+     <p>Planejamento de conteúdo e gestão de redes sociais para pequenos negócios.</p>
+     <a class="btn" href="perfil.html?p=camila" style="margin-top: 10px;">Ver perfil</a>
+    </article>
+    <article class="prof" data-category="Saúde" data-price="150" data-rating="4.9">
+     <img class="big" src="img/bruno.jpg" alt="Bruno Lima"/>
+     <h3>Bruno Lima</h3>
+     <p>Personal trainer</p>
+     <p class="stars">★ 4,9 &middot; 24 avaliações</p>
+     <p>Treinos personalizados e acompanhamento de atividades físicas.</p>
+     <a class="btn" href="perfil.html?p=bruno" style="margin-top: 10px;">Ver perfil</a>
+    </article>
+    <article class="prof" data-category="Jurídico" data-price="300" data-rating="4.8">
+     <img class="big" src="img/fernanda.jpg" alt="Fernanda Martins"/>
+     <h3>Fernanda Martins</h3>
+     <p>Advogada</p>
+     <p class="stars">★ 4,8 &middot; 17 avaliações</p>
+     <p>Orientação jurídica e análise de contratos.</p>
+     <a class="btn" href="perfil.html?p=fernanda" style="margin-top: 10px;">Ver perfil</a>
+    </article>
+    <article class="prof" data-category="Finanças" data-price="200" data-rating="4.6">
+     <img class="big" src="img/diego.jpg" alt="Diego Oliveira"/>
+     <h3>Diego Oliveira</h3>
+     <p>Consultor financeiro</p>
+     <p class="stars">★ 4,6 &middot; 12 avaliações</p>
+     <p>Organização de orçamento e planejamento financeiro.</p>
+     <a class="btn" href="perfil.html?p=diego" style="margin-top: 10px;">Ver perfil</a>
+    </article>
+    <article class="prof" data-category="Diversos" data-price="100" data-rating="4.9">
+     <img class="big" src="img/pedro.jpg" alt="Pedro Souza"/>
+     <h3>Pedro Souza</h3>
+     <p>Eletricista</p>
+     <p class="stars">★ 4,9 &middot; 31 avaliações</p>
+     <p>Instalações e pequenos reparos elétricos residenciais.</p>
+     <a class="btn" href="perfil.html?p=pedro" style="margin-top: 10px;">Ver perfil</a>
+    </article>
+   </div>
+  </main>
+  <footer class="footer">
+   <div>
+    <b>conecta, tu</b>
+    <p>serviços que conectam pessoas.</p>
+    <p>Encontre profissionais de confiança, peça orçamentos e acompanhe cada solicitação em um só lugar.</p>
+   </div>
+   <div>
+    <b>Contato</b>
+    <p>contato@conectatu.com</p>
+    <p>Telefone: <a href="tel:+5531999999999">(31) 99999-9999</a></p>
+   </div>
+   <div>
+    <a href="como-funciona.html">Como funciona</a>
+    <a href="servicos.html">Profissionais</a>
+    <a href="login.html">Entrar</a>
+    <a href="cadastro.html">Criar conta</a>
+   </div>
+   <p class="footer-copy">© 2026 conecta, tu. Todos os direitos reservados.</p>
+  </footer>
+   <script src="js/app.js" defer></script>
+ </body>
+</html>

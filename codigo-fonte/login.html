@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Login - conecta, tu</title>
+  <link href="css/global.css" rel="stylesheet"/>
+  <link href="css/auth.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="top">
+   <a class="logo" href="index.html"><img src="img/logo.png" alt="conecta, tu"/></a>
+   <nav aria-label="Navegação principal" class="topnav">
+    <a href="servicos.html">Encontre serviços</a>
+    <a href="como-funciona.html">Como funciona</a>
+    <a href="login.html">Entrar</a>
+    <a class="out" href="cadastro.html">Criar conta</a>
+   </nav>
+  </header>
+  <main class="auth">
+   <section class="panel">
+    <h2 class="center">conecta, tu</h2>
+    <p class="muted center">Entre para continuar</p>
+    <form action="cliente.html" method="get">
+     <div class="field">
+      <label>E-mail</label>
+      <input name="email" autocomplete="email" placeholder="seu@email.com" required type="email"/>
+     </div>
+     <div class="field">
+      <label>Senha</label>
+      <input name="senha" autocomplete="current-password" required type="password"/>
+     </div>
+     <button class="btn full" type="submit">Entrar</button>
+    </form>
+    <p class="center" style="margin-top: 15px;">
+     <a href="cadastro.html">Criar conta</a>
+    </p>
+   </section>
+  </main>
+  <footer class="footer">
+   <div>
+    <b>conecta, tu</b>
+    <p>serviços que conectam pessoas.</p>
+    <p>Encontre profissionais de confiança, peça orçamentos e acompanhe cada solicitação em um só lugar.</p>
+   </div>
+   <div>
+    <b>Contato</b>
+    <p>contato@conectatu.com</p>
+    <p>Telefone: <a href="tel:+5531999999999">(31) 99999-9999</a></p>
+   </div>
+   <div>
+    <a href="como-funciona.html">Como funciona</a>
+    <a href="servicos.html">Profissionais</a>
+    <a href="login.html">Entrar</a>
+    <a href="cadastro.html">Criar conta</a>
+   </div>
+   <p class="footer-copy">© 2026 conecta, tu. Todos os direitos reservados.</p>
+  </footer>
+   <script src="js/app.js" defer></script>
+ </body>
+</html>

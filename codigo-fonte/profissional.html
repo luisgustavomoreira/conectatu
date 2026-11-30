@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Painel do profissional - conecta, tu</title>
+  <link href="css/global.css" rel="stylesheet"/>
+  <link href="css/dashboard.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="top">
+   <a class="logo" href="index.html"><img src="img/logo.png" alt="conecta, tu"/></a>
+   <nav aria-label="Navegação principal" class="topnav">
+    <a href="servicos.html">Encontre serviços</a>
+    <a href="como-funciona.html">Como funciona</a>
+    <a href="login.html">Entrar</a>
+    <a class="out" href="cadastro.html">Criar conta</a>
+   </nav>
+  </header>
+  <div class="layout">
+   <aside class="side">
+    <b>Área profissional</b>
+    <a href="profissional.html">⌂ Relatório</a>
+    <a href="profissional-solicitacoes.html">▤ Solicitações recebidas</a>
+    <a href="profissional-avaliacoes.html">★ Avaliações recebidas</a>
+    <a href="profissional-perfil.html">♙ Editar perfil</a>
+   </aside>
+   <main class="work">
+    <h1>Relatório</h1>
+    <p class="muted">Gerencie suas solicitações e acompanhe o desempenho do seu perfil.</p>
+    <div class="grid3">
+     <section class="panel">
+      <div class="muted">Solicitações pendentes</div>
+      <div class="metric" id="total-pendentes">0</div>
+      <a href="profissional-solicitacoes.html" style="display: inline-block; margin-top: 10px;">Ver solicitações</a>
+     </section>
+     <section class="panel">
+      <div class="muted">Avaliação média</div>
+      <div class="metric">4,9 ★</div>
+      <a href="profissional-avaliacoes.html" style="display: inline-block; margin-top: 10px;">Ver avaliações</a>
+     </section>
+     <section class="panel">
+      <div class="muted">Seu perfil</div>
+      <p>Designer gráfica</p>
+      <a href="profissional-perfil.html" style="display: inline-block; margin-top: 10px;">Editar perfil</a>
+     </section>
+    </div>
+    <div class="charts">
+     <section class="panel">
+      <div class="muted">Quanto ganhou (solicitações aceitas)</div>
+      <div class="metric" id="total-ganhos">R$ 0,00</div>
+      <div class="chart" id="grafico-ganhos">
+       <p class="muted">Os dados aparecem quando você aceitar uma solicitação.</p>
+      </div>
+     </section>
+     <section class="panel">
+      <div class="muted">Clientes atendidos (solicitações aceitas)</div>
+      <div class="metric" id="total-clientes">0</div>
+      <div class="chart" id="grafico-clientes">
+       <p class="muted">Os dados aparecem quando você aceitar uma solicitação.</p>
+      </div>
+     </section>
+    </div>
+   </main>
+  </div>
+  <footer class="footer">
+   <div>
+    <b>conecta, tu</b>
+    <p>serviços que conectam pessoas.</p>
+    <p>Encontre profissionais de confiança, peça orçamentos e acompanhe cada solicitação em um só lugar.</p>
+   </div>
+   <div>
+    <b>Contato</b>
+    <p>contato@conectatu.com</p>
+    <p>Telefone: <a href="tel:+5531999999999">(31) 99999-9999</a></p>
+   </div>
+   <div>
+    <a href="como-funciona.html">Como funciona</a>
+    <a href="servicos.html">Profissionais</a>
+    <a href="login.html">Entrar</a>
+    <a href="cadastro.html">Criar conta</a>
+   </div>
+   <p class="footer-copy">© 2026 conecta, tu. Todos os direitos reservados.</p>
+  </footer>
+   <script src="js/app.js" defer></script>
+ </body>
+</html>

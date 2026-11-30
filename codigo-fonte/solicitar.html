@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Solicitar serviço - conecta, tu</title>
+  <link href="css/global.css" rel="stylesheet"/>
+  <link href="css/servicos.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="top">
+   <a class="logo" href="index.html"><img src="img/logo.png" alt="conecta, tu"/></a>
+   <nav aria-label="Navegação principal" class="topnav">
+    <a href="servicos.html">Encontre serviços</a>
+    <a href="como-funciona.html">Como funciona</a>
+    <a href="login.html">Entrar</a>
+    <a class="out" href="cadastro.html">Criar conta</a>
+   </nav>
+  </header>
+  <main class="section">
+   <section class="panel" style="max-width: 920px; margin: 0 auto;">
+    <a class="btn light btn-back" href="perfil.html">&larr; Voltar</a>
+    <h1>Solicitar serviço</h1>
+    <p class="muted">Solicitação para Mariana Costa &middot; Designer gráfica</p>
+    <form action="#" method="post">
+     <div class="field">
+      <label>Serviço</label>
+      <input name="servico" readonly value="Identidade visual"/>
+     </div>
+     <div class="field">
+      <label>Descrição</label>
+      <textarea name="descricao" maxlength="500" minlength="10" placeholder="Descreva o que você precisa..." required></textarea>
+     </div>
+     <div class="grid3">
+      <div class="field"><label>Data desejada</label><input name="data" type="date" required/></div>
+      <div class="field"><label>Horário</label><input name="horario" type="time" required/></div>
+      <div class="field"><label>Orçamento (R$)</label><input name="orcamento" min="0" placeholder="Ex.: 250" type="number" required/></div>
+     </div>
+     <div class="grid3">
+      <div class="field">
+       <label>Forma de pagamento</label>
+       <select name="pagamento" required>
+        <option value="">Selecione</option>
+        <option>Pix</option>
+        <option>Débito</option>
+        <option>Crédito</option>
+        <option>Parcelamento</option>
+       </select>
+      </div>
+      <div class="field" id="campo-parcelas" hidden>
+       <label>Parcelas no crédito</label>
+       <select name="parcelas">
+        <option>2x</option>
+        <option>3x</option>
+        <option>4x</option>
+        <option>5x</option>
+        <option>6x</option>
+       </select>
+      </div>
+     </div>
+     <button class="btn" type="submit" style="margin-top: 15px;">Enviar solicitação</button>
+    </form>
+   </section>
+  </main>
+  <footer class="footer">
+   <div>
+    <b>conecta, tu</b>
+    <p>serviços que conectam pessoas.</p>
+    <p>Encontre profissionais de confiança, peça orçamentos e acompanhe cada solicitação em um só lugar.</p>
+   </div>
+   <div>
+    <b>Contato</b>
+    <p>contato@conectatu.com</p>
+    <p>Telefone: <a href="tel:+5531999999999">(31) 99999-9999</a></p>
+   </div>
+   <div>
+    <a href="como-funciona.html">Como funciona</a>
+    <a href="servicos.html">Profissionais</a>
+    <a href="login.html">Entrar</a>
+    <a href="cadastro.html">Criar conta</a>
+   </div>
+   <p class="footer-copy">© 2026 conecta, tu. Todos os direitos reservados.</p>
+  </footer>
+   <script src="js/app.js" defer></script>
+ </body>
+</html>
