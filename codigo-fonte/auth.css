@@ -1,0 +1,26 @@
+.auth {
+    min-height: calc(100vh - 54px);
+    display: grid;
+    place-items: center;
+    padding: 25px;
+}
+
+.auth .panel {
+    width: min(100%, 420px);
+}
+
+.address-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 16px;
+}
+
+.address-grid .field {
+    min-width: 0;
+}
+
+@media(max-width: 700px) {
+    .address-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
