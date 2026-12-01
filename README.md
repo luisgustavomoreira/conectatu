@@ -29,8 +29,8 @@ O objetivo geral deste projeto é a criação de uma aplicação web de fácil a
 <li><a href="documento/03-Metodologia.md"> Metodologia</a></li>
 <li><a href="documento/04-Projeto de Interface.md"> Projeto de Interface</a></li>
 <li><a href="documento/05-Template padrão da Aplicação.md"> Template padrão da Aplicação</a></li>
-<li><a href="documentos/06-Programação de Funcionalidades.md"> Programação de Funcionalidades</a></li>
-<li><a href="documentos/07-Referências Bibliográficas.md"> Referências Bibliográficas</a></li>
+<li><a href="documento/06-Programação de Funcionalidades.md"> Programação de Funcionalidades</a></li>
+<li><a href="documento/07-Referências Bibliográficas.md"> Referências Bibliográficas</a></li>
 </ol>
 
 # Hospedagem
