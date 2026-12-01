@@ -10,12 +10,8 @@ O objetivo geral deste projeto é a criação de uma aplicação web de fácil a
 
 ## Integrantes
 
-* Ana Gabriela da Silva Santana
 * Lucas Vinícius Moreira da Silva
-* Luis Felipe Araujo Custodio
 * Luis Gustavo Moreira Gomes
-* Luísa Dias Silva
-* Renato de Souza Freitas
 
 ## Orientador
 
