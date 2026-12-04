@@ -10,7 +10,6 @@ O objetivo geral deste projeto é a criação de uma aplicação web de fácil a
 
 ## Integrantes
 
-* Lucas Vinícius Moreira da Silva
 * Luis Gustavo Moreira Gomes
 
 ## Orientador
