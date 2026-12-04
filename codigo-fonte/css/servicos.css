@@ -73,7 +73,6 @@
     }
 }
 
-/* Fotos dos profissionais */
 img.big {
     object-fit: cover;
     flex-shrink: 0;
