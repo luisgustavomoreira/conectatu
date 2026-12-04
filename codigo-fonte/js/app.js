@@ -30,10 +30,9 @@
     window.location.href = type === 'profissional' ? 'profissional.html' : 'cliente.html';
   };
 
-  // Cada tipo de conta só abre a sua própria área.
   const pagina = location.pathname.split('/').pop();
   const areaCliente = ['cliente.html', 'cliente-perfil.html', 'cliente-solicitacoes.html'];
-  const areaProfissional = ['profissional.html', 'profissional-perfil.html', 'profissional-solicitacoes.html', 'profissional-avaliacoes.html'];
+  const areaProfissional = ['profissional.html', 'profissional-clientes.html', 'profissional-perfil.html', 'profissional-solicitacoes.html', 'profissional-avaliacoes.html'];
   if (areaCliente.includes(pagina) || areaProfissional.includes(pagina)) {
     const logado = currentUser();
     if (!logado) {
@@ -60,7 +59,6 @@
       users.push(user);
       write(STORAGE.users, users);
       write(STORAGE.current, { name, email, type });
-      // Perfil inicial com tudo que foi preenchido (o campo "nome" vira "nome" do perfil, "telefone" também).
       const profile = {};
       new FormData(form).forEach((val, field) => {
         if (field !== 'senha' && field !== 'tipo') profile[field] = String(val).trim();
@@ -86,7 +84,6 @@
     });
   }
 
-  // Perfil escolhido: o endereço informa quem é (ex.: perfil.html?p=pedro).
   const PROFISSIONAIS = {
     mariana: {
       nome: 'Mariana Costa', funcao: 'Designer gráfica', nota: '4,9', avaliacoes: 28, experiencia: '5 anos', preco: '250,00',
@@ -146,6 +143,9 @@
     const foto = document.querySelector('.profilehead img');
     foto.src = `img/${escolhido}.jpg`;
     foto.alt = prof.nome;
+    if (['rafael', 'juliana', 'camila', 'bruno', 'fernanda', 'diego', 'pedro'].includes(escolhido)) {
+      document.querySelector('main').style.background = `url(img/fundo-${escolhido}.webp) center / cover no-repeat fixed`;
+    }
     texto('.profilehead h1', prof.nome);
     texto('.profilehead p', prof.funcao);
     texto('.profilehead .stars', `★ ${prof.nota} (${prof.avaliacoes} avaliações)`);
@@ -385,6 +385,25 @@
     drawChart('#grafico-clientes', month => month.clients.size, String);
   }
 
+  if (location.pathname.endsWith('/profissional-clientes.html')) {
+    const panel = document.querySelector('main .panel');
+    const clientes = {};
+    read(STORAGE.requests).filter(request => request.status === 'Aceita').forEach(request => {
+      if (!clientes[request.client]) clientes[request.client] = { servicos: 0, total: 0 };
+      clientes[request.client].servicos += 1;
+      clientes[request.client].total += Number(request.budget) || 0;
+    });
+    const nomes = Object.keys(clientes);
+    if (nomes.length && panel) {
+      panel.classList.remove('empty-state');
+      panel.innerHTML = '<h2>Clientes atendidos</h2>' + nomes.map(nome => `
+        <article class="request-item">
+          <h3>${escapeHtml(nome)}</h3>
+          <p class="muted">${clientes[nome].servicos} serviço(s) aceito(s) · Total: R$ ${clientes[nome].total}</p>
+        </article>`).join('');
+    }
+  }
+
   function paymentText(request) {
     if (!request.payment) return 'Não informado';
     return request.installments ? `${request.payment} em ${request.installments} no crédito` : request.payment;
@@ -397,7 +416,6 @@
   // Atualiza saudação quando há uma sessão local.
   const user = currentUser();
 
-  // Menu do topo: com sessão, mostra o nome do usuário e o botão Sair no lugar de Entrar/Criar conta.
   const menuTopo = document.querySelector('.topnav');
   if (user && menuTopo) {
     menuTopo.querySelector('a[href="login.html"]')?.remove();
@@ -406,13 +424,22 @@
     meuNome.href = user.type === 'profissional' ? 'profissional.html' : 'cliente.html';
     meuNome.textContent = `Olá, ${user.name.split(' ')[0]}`;
     meuNome.title = 'Abrir minha área';
+    const atalhos = user.type === 'profissional'
+      ? [['profissional-solicitacoes.html', 'Solicitações'], ['profissional-clientes.html', 'Meus clientes']]
+      : [['cliente-solicitacoes.html', 'Minhas solicitações']];
+    const links = atalhos.map(([href, texto]) => {
+      const atalho = document.createElement('a');
+      atalho.href = href;
+      atalho.textContent = texto;
+      return atalho;
+    });
     const sair = document.createElement('a');
     sair.href = 'index.html';
     sair.className = 'out';
     sair.textContent = 'Sair';
     sair.addEventListener('click', () => localStorage.removeItem(STORAGE.current));
-    if (criarConta) criarConta.replaceWith(meuNome, sair);
-    else menuTopo.append(meuNome, sair);
+    if (criarConta) criarConta.replaceWith(...links, meuNome, sair);
+    else menuTopo.append(...links, meuNome, sair);
   }
   if (user && location.pathname.endsWith('/cliente.html')) {
     const heading = document.querySelector('main h1');
